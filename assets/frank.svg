@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="144" viewBox="0 0 880 144" role="img" aria-labelledby="title desc">
+  <title id="title">Frank Shaw</title>
+  <desc id="desc">A purple snake chases gold dots around a green pixel signature. Each dot marks an active day on fengshaw1’s public contribution grid from 2025-12-21 to 2026-12-26.</desc>
+  <defs>
+    <pattern id="cell" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" rx="2.5" fill="white"/>
+    </pattern>
+    <mask id="grid" maskUnits="userSpaceOnUse" x="0" y="0" width="844" height="108">
+      <path fill="url(#cell)" d="M0 0h844v108H0z"/>
+    </mask>
+    <linearGradient id="jade" x2="1" y2="0.35">
+      <stop class="a"/><stop offset=".58" class="b"/><stop offset="1" class="c"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .field { fill: #ebeff2 }
+    .a { stop-color: #067d75 }
+    .b { stop-color: #16a16c }
+    .c { stop-color: #55bd56 }
+    .seed { fill: #f6b634; stroke: #c27f05; stroke-width: 1 }
+    @media (prefers-color-scheme: dark) {
+      .field { fill: #1f2935 }
+      .a { stop-color: #30bea8 }
+      .b { stop-color: #53d982 }
+      .c { stop-color: #a7dd5c }
+      .seed { fill: #ffd168; stroke: #ffb838 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .run { animation: trail 18.46s linear infinite }
+      .look { animation: turn 18.46s steps(1,end) -5.2s infinite }
+      .seed { animation-duration: 18.46s; animation-delay: -5.2s; animation-iteration-count: infinite }
+    }
+    @keyframes trail {
+      0% { transform: translate(22px, 54px) }
+      1.408% { transform: translate(22px, 22px) }
+      4.225% { transform: translate(86px, 22px) }
+      4.93% { transform: translate(86px, 6px) }
+      9.155% { transform: translate(182px, 6px) }
+      10.563% { transform: translate(182px, 38px) }
+      12.676% { transform: translate(230px, 38px) }
+      14.085% { transform: translate(230px, 6px) }
+      17.606% { transform: translate(310px, 6px) }
+      18.31% { transform: translate(310px, 22px) }
+      19.718% { transform: translate(342px, 22px) }
+      20.423% { transform: translate(342px, 6px) }
+      24.648% { transform: translate(438px, 6px) }
+      26.761% { transform: translate(438px, 54px) }
+      28.873% { transform: translate(486px, 54px) }
+      30.986% { transform: translate(486px, 6px) }
+      37.324% { transform: translate(630px, 6px) }
+      38.732% { transform: translate(630px, 38px) }
+      40.141% { transform: translate(662px, 38px) }
+      41.549% { transform: translate(662px, 6px) }
+      47.887% { transform: translate(806px, 6px) }
+      49.296% { transform: translate(806px, 38px) }
+      50.704% { transform: translate(838px, 38px) }
+      53.521% { transform: translate(838px, 102px) }
+      60.563% { transform: translate(678px, 102px) }
+      61.268% { transform: translate(678px, 86px) }
+      63.38% { transform: translate(630px, 86px) }
+      64.085% { transform: translate(630px, 102px) }
+      70.423% { transform: translate(486px, 102px) }
+      71.127% { transform: translate(486px, 86px) }
+      73.239% { transform: translate(438px, 86px) }
+      73.944% { transform: translate(438px, 102px) }
+      80.986% { transform: translate(278px, 102px) }
+      82.394% { transform: translate(278px, 70px) }
+      83.803% { transform: translate(246px, 70px) }
+      85.211% { transform: translate(246px, 102px) }
+      90.845% { transform: translate(118px, 102px) }
+      91.549% { transform: translate(118px, 86px) }
+      92.958% { transform: translate(86px, 86px) }
+      93.662% { transform: translate(86px, 102px) }
+      97.183% { transform: translate(6px, 102px) }
+      99.296% { transform: translate(6px, 54px) }
+      100% { transform: translate(22px, 54px) }
+    }
+    @keyframes turn {
+      1.408%, 4.93%, 10.563%, 14.085%, 18.31%, 20.423%, 26.761%, 30.986%, 38.732%, 41.549%, 49.296%, 99.296% { transform: rotate(0deg) }
+      9.155%, 17.606%, 24.648%, 37.324%, 47.887%, 50.704%, 63.38%, 73.239%, 83.803%, 92.958% { transform: rotate(90deg) }
+      53.521%, 61.268%, 64.085%, 71.127%, 73.944%, 82.394%, 85.211%, 91.549%, 93.662% { transform: rotate(180deg) }
+      0%, 4.225%, 12.676%, 19.718%, 28.873%, 40.141%, 60.563%, 70.423%, 80.986%, 90.845%, 97.183%, 100% { transform: rotate(270deg) }
+    }
+    @keyframes seed0 { 0%, 3.887% { opacity: 1 } 4.225%, 19.718% { opacity: 0 } 22.535%, 100% { opacity: 1 } }
+    @keyframes seed1 { 0%, 19.38% { opacity: 1 } 19.718%, 35.211% { opacity: 0 } 38.028%, 100% { opacity: 1 } }
+    @keyframes seed2 { 0%, 51.07% { opacity: 1 } 51.408%, 66.901% { opacity: 0 } 69.718%, 100% { opacity: 1 } }
+    @keyframes seed3 { 0%, 51.775% { opacity: 1 } 52.113%, 67.606% { opacity: 0 } 70.423%, 100% { opacity: 1 } }
+    @keyframes seed4 { 0%, 52.479% { opacity: 1 } 52.817%, 68.31% { opacity: 0 } 71.127%, 100% { opacity: 1 } }
+    @keyframes seed5 { 0%, 53.183% { opacity: 1 } 53.521%, 69.014% { opacity: 0 } 71.831%, 100% { opacity: 1 } }
+  </style>
+  <g transform="translate(18 18)">
+    <g mask="url(#grid)">
+      <path class="field" d="M0 0h844v108H0z"/>
+      <path fill="url(#jade)" d="
+      M32 16h60v12h-60zM112 16h44v12h-44zM208 16h28v12h-28zM272 16h12v12h-12zM336 16h12v12h-12zM368 16h12v12h-12zM416 16h12v12h-12zM512 16h44v12h-44zM576 16h12v12h-12zM624 16h12v12h-12zM672 16h28v12h-28zM736 16h12v12h-12zM800 16h12v12h-12z
+      M32 32h12v12h-12zM112 32h12v12h-12zM160 32h12v12h-12zM192 32h12v12h-12zM240 32h12v12h-12zM272 32h28v12h-28zM336 32h12v12h-12zM368 32h12v12h-12zM400 32h12v12h-12zM496 32h12v12h-12zM576 32h12v12h-12zM624 32h12v12h-12zM656 32h12v12h-12zM704 32h12v12h-12zM736 32h12v12h-12zM800 32h12v12h-12z
+      M32 48h44v12h-44zM112 48h44v12h-44zM192 48h60v12h-60zM272 48h12v12h-12zM304 48h12v12h-12zM336 48h12v12h-12zM368 48h28v12h-28zM512 48h28v12h-28zM576 48h60v12h-60zM656 48h60v12h-60zM736 48h12v12h-12zM768 48h12v12h-12zM800 48h12v12h-12z
+      M32 64h12v12h-12zM112 64h12v12h-12zM144 64h12v12h-12zM192 64h12v12h-12zM240 64h12v12h-12zM272 64h12v12h-12zM320 64h28v12h-28zM368 64h12v12h-12zM400 64h12v12h-12zM544 64h12v12h-12zM576 64h12v12h-12zM624 64h12v12h-12zM656 64h12v12h-12zM704 64h12v12h-12zM736 64h12v12h-12zM768 64h12v12h-12zM800 64h12v12h-12z
+      M32 80h12v12h-12zM112 80h12v12h-12zM160 80h12v12h-12zM192 80h12v12h-12zM240 80h12v12h-12zM272 80h12v12h-12zM336 80h12v12h-12zM368 80h12v12h-12zM416 80h12v12h-12zM496 80h44v12h-44zM576 80h12v12h-12zM624 80h12v12h-12zM656 80h12v12h-12zM704 80h12v12h-12zM752 80h12v12h-12zM784 80h12v12h-12z"/>
+    </g>
+    <circle class="seed" cx="86" cy="22" r="4" style="animation-name:seed0"/>
+    <circle class="seed" cx="342" cy="22" r="5" style="animation-name:seed1"/>
+    <circle class="seed" cx="838" cy="54" r="4.55" style="animation-name:seed2"/>
+    <circle class="seed" cx="838" cy="70" r="5" style="animation-name:seed3"/>
+    <circle class="seed" cx="838" cy="86" r="5" style="animation-name:seed4"/>
+    <circle class="seed" cx="838" cy="102" r="5" style="animation-name:seed5"/>
+    <g class="run" style="animation-delay:-4.42s" transform="translate(422 6)"><rect x="-4" y="-4" width="8" height="8" rx="2.5" fill="#c9bcf9"/></g>
+    <g class="run" style="animation-delay:-4.55s" transform="translate(438 6)"><rect x="-5.25" y="-5.25" width="10.5" height="10.5" rx="3" fill="#b3a4f6"/></g>
+    <g class="run" style="animation-delay:-4.68s" transform="translate(438 22)"><rect x="-6.4" y="-6.4" width="12.8" height="12.8" rx="3.5" fill="#9988ee"/></g>
+    <g class="run" style="animation-delay:-4.81s" transform="translate(438 38)"><rect x="-7" y="-7" width="14" height="14" rx="4" fill="#8173e8"/></g>
+    <g class="run" style="animation-delay:-4.94s" transform="translate(438 54)"><rect x="-7.5" y="-7.5" width="15" height="15" rx="4.5" fill="#6859d5"/></g>
+    <g class="run" style="animation-delay:-5.07s" transform="translate(454 54)"><rect x="-8" y="-8" width="16" height="16" rx="5" fill="#5646be"/></g>
+    <g class="run" style="animation-delay:-5.2s" transform="translate(470 54)">
+      <rect x="-8.5" y="-8.5" width="17" height="17" rx="5.7" fill="#4433a6"/>
+      <g class="look">
+        <path d="M8 0h4l2.5-2m-2.5 2 2.5 2" fill="none" stroke="#ff6176" stroke-linecap="round" stroke-width="1.6"/>
+        <circle cx="3" cy="-3.6" r="1.85" fill="white"/><circle cx="3" cy="3.6" r="1.85" fill="white"/>
+      </g>
+    </g>
+  </g>
+</svg>

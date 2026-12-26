@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="144" viewBox="0 0 880 144" role="img" aria-labelledby="title desc">
+  <title id="title">Frank Shaw</title>
+  <desc id="desc">A purple snake and gold dots sit around a green pixel signature. Each dot marks an active day on fengshaw1’s public contribution grid from 2025-12-21 to 2026-12-26.</desc>
+  <defs>
+    <pattern id="cell" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" rx="2.5" fill="white"/>
+    </pattern>
+    <mask id="grid" maskUnits="userSpaceOnUse" x="0" y="0" width="844" height="108">
+      <path fill="url(#cell)" d="M0 0h844v108H0z"/>
+    </mask>
+    <linearGradient id="jade" x2="1" y2="0.35">
+      <stop class="a"/><stop offset=".58" class="b"/><stop offset="1" class="c"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .field { fill: #ebeff2 }
+    .a { stop-color: #067d75 }
+    .b { stop-color: #16a16c }
+    .c { stop-color: #55bd56 }
+    .seed { fill: #f6b634; stroke: #c27f05; stroke-width: 1 }
+    @media (prefers-color-scheme: dark) {
+      .field { fill: #1f2935 }
+      .a { stop-color: #30bea8 }
+      .b { stop-color: #53d982 }
+      .c { stop-color: #a7dd5c }
+      .seed { fill: #ffd168; stroke: #ffb838 }
+    }
+  </style>
+  <g transform="translate(18 18)">
+    <g mask="url(#grid)">
+      <path class="field" d="M0 0h844v108H0z"/>
+      <path fill="url(#jade)" d="
+      M32 16h60v12h-60zM112 16h44v12h-44zM208 16h28v12h-28zM272 16h12v12h-12zM336 16h12v12h-12zM368 16h12v12h-12zM416 16h12v12h-12zM512 16h44v12h-44zM576 16h12v12h-12zM624 16h12v12h-12zM672 16h28v12h-28zM736 16h12v12h-12zM800 16h12v12h-12z
+      M32 32h12v12h-12zM112 32h12v12h-12zM160 32h12v12h-12zM192 32h12v12h-12zM240 32h12v12h-12zM272 32h28v12h-28zM336 32h12v12h-12zM368 32h12v12h-12zM400 32h12v12h-12zM496 32h12v12h-12zM576 32h12v12h-12zM624 32h12v12h-12zM656 32h12v12h-12zM704 32h12v12h-12zM736 32h12v12h-12zM800 32h12v12h-12z
+      M32 48h44v12h-44zM112 48h44v12h-44zM192 48h60v12h-60zM272 48h12v12h-12zM304 48h12v12h-12zM336 48h12v12h-12zM368 48h28v12h-28zM512 48h28v12h-28zM576 48h60v12h-60zM656 48h60v12h-60zM736 48h12v12h-12zM768 48h12v12h-12zM800 48h12v12h-12z
+      M32 64h12v12h-12zM112 64h12v12h-12zM144 64h12v12h-12zM192 64h12v12h-12zM240 64h12v12h-12zM272 64h12v12h-12zM320 64h28v12h-28zM368 64h12v12h-12zM400 64h12v12h-12zM544 64h12v12h-12zM576 64h12v12h-12zM624 64h12v12h-12zM656 64h12v12h-12zM704 64h12v12h-12zM736 64h12v12h-12zM768 64h12v12h-12zM800 64h12v12h-12z
+      M32 80h12v12h-12zM112 80h12v12h-12zM160 80h12v12h-12zM192 80h12v12h-12zM240 80h12v12h-12zM272 80h12v12h-12zM336 80h12v12h-12zM368 80h12v12h-12zM416 80h12v12h-12zM496 80h44v12h-44zM576 80h12v12h-12zM624 80h12v12h-12zM656 80h12v12h-12zM704 80h12v12h-12zM752 80h12v12h-12zM784 80h12v12h-12z"/>
+    </g>
+    <circle class="seed" cx="86" cy="22" r="4"/>
+    <circle class="seed" cx="342" cy="22" r="5"/>
+    <circle class="seed" cx="838" cy="54" r="4.55"/>
+    <circle class="seed" cx="838" cy="70" r="5"/>
+    <circle class="seed" cx="838" cy="86" r="5"/>
+    <circle class="seed" cx="838" cy="102" r="5"/>
+    <g transform="translate(422 6)"><rect x="-4" y="-4" width="8" height="8" rx="2.5" fill="#c9bcf9"/></g>
+    <g transform="translate(438 6)"><rect x="-5.25" y="-5.25" width="10.5" height="10.5" rx="3" fill="#b3a4f6"/></g>
+    <g transform="translate(438 22)"><rect x="-6.4" y="-6.4" width="12.8" height="12.8" rx="3.5" fill="#9988ee"/></g>
+    <g transform="translate(438 38)"><rect x="-7" y="-7" width="14" height="14" rx="4" fill="#8173e8"/></g>
+    <g transform="translate(438 54)"><rect x="-7.5" y="-7.5" width="15" height="15" rx="4.5" fill="#6859d5"/></g>
+    <g transform="translate(454 54)"><rect x="-8" y="-8" width="16" height="16" rx="5" fill="#5646be"/></g>
+    <g transform="translate(470 54)">
+      <rect x="-8.5" y="-8.5" width="17" height="17" rx="5.7" fill="#4433a6"/>
+      <g>
+        <path d="M8 0h4l2.5-2m-2.5 2 2.5 2" fill="none" stroke="#ff6176" stroke-linecap="round" stroke-width="1.6"/>
+        <circle cx="3" cy="-3.6" r="1.85" fill="white"/><circle cx="3" cy="3.6" r="1.85" fill="white"/>
+      </g>
+    </g>
+  </g>
+</svg>
